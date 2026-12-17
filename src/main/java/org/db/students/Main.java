@@ -19,6 +19,7 @@ public class Main {
             } else {
                 STUDENT_COMMAND_HANDLER.processCommand(command);
             }
+
         }
     }
 
